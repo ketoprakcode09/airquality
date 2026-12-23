@@ -4,3 +4,8 @@ pandas
 pyyaml
 scikit-learn
 tqdm
+matplotlib
+imblearn
+seaborn
+scipy
+statsmodels
