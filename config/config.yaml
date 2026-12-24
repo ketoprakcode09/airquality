@@ -83,3 +83,5 @@ range_stasiun:
 - DKI3 (Jagakarsa)
 - DKI4 (Lubang Buaya)
 - DKI5 (Kebon Jeruk) Jakarta Barat
+path_training_log: ../logs/training_log.json
+path_production_model: ../models/best_model.pkl
