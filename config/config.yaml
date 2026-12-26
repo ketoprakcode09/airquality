@@ -23,9 +23,9 @@ features:
 impute_co: 11.0
 impute_no2: 18.0
 impute_o3: 29.0
-impute_pm10: 53.10582386363637
-impute_pm25: 79.92229484386347
-impute_so2: 35.307242136064374
+impute_pm10: 52.99787234042553
+impute_pm25: 79.56078147612156
+impute_so2: 35.22793053545586
 label: category
 label_categories:
 - BAIK
@@ -56,9 +56,9 @@ path_data_valid:
 - ../data/interim/X_valid.pkl
 - ../data/interim/y_valid.pkl
 path_data_validated: ../data/interim/validated_data.pkl
-path_fitted_encoder_label: ../models/label_encoder.pk1
+path_fitted_encoder_label: ../models/label_encoder.pkl
 path_fitted_encoder_stasiun: ../models/ohe_stasiun.pkl
-path_fitted_scaler: ../models/scaler.pk1
+path_fitted_scaler: ../models/scaler.pkl
 range_co:
 - -1
 - 47

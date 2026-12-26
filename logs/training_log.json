@@ -161,5 +161,522 @@
             "SMOTE",
             "SMOTE"
         ]
+    },
+    {
+        "model_id": "2b942d5a60164bb2891d08151f6d0b79",
+        "model_name": "KNeighborsClassifier",
+        "data_configuration": "rus",
+        "scoring": "recall",
+        "train_score": 0.9118557044495447,
+        "cv_score": 0.9045351945351945,
+        "best_params": {
+            "model__weights": "distance",
+            "model__p": 2,
+            "model__n_neighbors": 4
+        },
+        "training_time": 3.91,
+        "training_date": "2026-12-24T23:15:29.871469+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "c9a9f2c7d1ad4bd29cb9df134d43c347",
+        "model_name": "LogisticRegression",
+        "data_configuration": "rus",
+        "scoring": "recall",
+        "train_score": 0.8685526023543346,
+        "cv_score": 0.8706474606474606,
+        "best_params": {
+            "model__C": 1.0
+        },
+        "training_time": 0.09,
+        "training_date": "2026-12-24T23:15:33.785398+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "20ec0c7b13c64a518382948a9d9c8542",
+        "model_name": "DecisionTreeClassifier",
+        "data_configuration": "rus",
+        "scoring": "recall",
+        "train_score": 0.9534250758865774,
+        "cv_score": 0.9430294030294031,
+        "best_params": {
+            "model__max_depth": 7
+        },
+        "training_time": 0.23,
+        "training_date": "2026-12-24T23:15:33.879817+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "a028a7e93b3447ac9a6b4d37d6ab77c8",
+        "model_name": "BaggingClassifier",
+        "data_configuration": "rus",
+        "scoring": "recall",
+        "train_score": 0.9670939142666765,
+        "cv_score": 0.9614790614790614,
+        "best_params": {
+            "model__n_estimators": 100
+        },
+        "training_time": 3.92,
+        "training_date": "2026-12-24T23:15:34.114312+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "e1212d43cb7343feb998ad1f91b94e50",
+        "model_name": "RandomForestClassifier",
+        "data_configuration": "rus",
+        "scoring": "recall",
+        "train_score": 0.9549657584955948,
+        "cv_score": 0.9453192753192752,
+        "best_params": {
+            "model__n_estimators": 50,
+            "model__max_depth": 12
+        },
+        "training_time": 4.08,
+        "training_date": "2026-12-24T23:15:38.034120+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "e0fc64d5e50f40b5834ce3323358b268",
+        "model_name": "AdaBoostClassifier",
+        "data_configuration": "rus",
+        "scoring": "recall",
+        "train_score": 0.9855656326349301,
+        "cv_score": 0.9838223938223939,
+        "best_params": {
+            "model__n_estimators": 350,
+            "model__learning_rate": 1.0
+        },
+        "training_time": 6.21,
+        "training_date": "2026-12-24T23:15:42.117458+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "9ebf14d5319840918609fcc1147b99c3",
+        "model_name": "GradientBoostingClassifier",
+        "data_configuration": "rus",
+        "scoring": "recall",
+        "train_score": 0.9763278300140668,
+        "cv_score": 0.9707335907335907,
+        "best_params": {
+            "model__n_estimators": 500,
+            "model__max_depth": 2,
+            "model__learning_rate": 0.05
+        },
+        "training_time": 3.18,
+        "training_date": "2026-12-24T23:15:48.324763+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "a1e5ccbf1d314daf90af57d38ba15a14",
+        "model_name": "KNeighborsClassifier",
+        "data_configuration": "ros",
+        "scoring": "recall",
+        "train_score": 1.0,
+        "cv_score": 0.9792129492129493,
+        "best_params": {
+            "model__weights": "distance",
+            "model__p": 2,
+            "model__n_neighbors": 2
+        },
+        "training_time": 0.48,
+        "training_date": "2026-12-24T23:15:51.508054+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "f4c34e308b794264bc53ba0746528497",
+        "model_name": "LogisticRegression",
+        "data_configuration": "ros",
+        "scoring": "recall",
+        "train_score": 0.8758660324276301,
+        "cv_score": 0.876038016038016,
+        "best_params": {
+            "model__C": 1.0
+        },
+        "training_time": 0.07,
+        "training_date": "2026-12-24T23:15:51.993051+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "1c6c28d981e84395b078fee65f8990ba",
+        "model_name": "DecisionTreeClassifier",
+        "data_configuration": "ros",
+        "scoring": "recall",
+        "train_score": 0.9984602428370474,
+        "cv_score": 0.99,
+        "best_params": {
+            "model__max_depth": 7
+        },
+        "training_time": 0.21,
+        "training_date": "2026-12-24T23:15:52.065847+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "d826d96998f34d75bbfe5175745d4397",
+        "model_name": "BaggingClassifier",
+        "data_configuration": "ros",
+        "scoring": "recall",
+        "train_score": 1.0,
+        "cv_score": 0.9961538461538462,
+        "best_params": {
+            "model__n_estimators": 150
+        },
+        "training_time": 6.02,
+        "training_date": "2026-12-24T23:15:52.274055+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "7437dfd1252a4d4e9dea1cfb9d2b2eb1",
+        "model_name": "RandomForestClassifier",
+        "data_configuration": "ros",
+        "scoring": "recall",
+        "train_score": 0.9998075072184793,
+        "cv_score": 0.9976923076923077,
+        "best_params": {
+            "model__n_estimators": 250,
+            "model__max_depth": 9
+        },
+        "training_time": 5.38,
+        "training_date": "2026-12-24T23:15:58.291756+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "c97ae04b5a6843fbadbe128a887b698f",
+        "model_name": "AdaBoostClassifier",
+        "data_configuration": "ros",
+        "scoring": "recall",
+        "train_score": 1.0,
+        "cv_score": 1.0,
+        "best_params": {
+            "model__n_estimators": 250,
+            "model__learning_rate": 1.0
+        },
+        "training_time": 7.16,
+        "training_date": "2026-12-24T23:16:03.676876+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "a2f53b37886e40b09050a47ca315d84d",
+        "model_name": "GradientBoostingClassifier",
+        "data_configuration": "ros",
+        "scoring": "recall",
+        "train_score": 1.0,
+        "cv_score": 0.9969230769230769,
+        "best_params": {
+            "model__n_estimators": 150,
+            "model__max_depth": 5,
+            "model__learning_rate": 0.05
+        },
+        "training_time": 7.17,
+        "training_date": "2026-12-24T23:16:10.834815+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "30543cba837d43bcbf020babee8e5c1c",
+        "model_name": "KNeighborsClassifier",
+        "data_configuration": "smote",
+        "scoring": "recall",
+        "train_score": 1.0,
+        "cv_score": 0.9645856845856846,
+        "best_params": {
+            "model__weights": "distance",
+            "model__p": 2,
+            "model__n_neighbors": 2
+        },
+        "training_time": 0.55,
+        "training_date": "2026-12-24T23:16:18.001733+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "1c78816db555420f99aadbcea0dc09f4",
+        "model_name": "LogisticRegression",
+        "data_configuration": "smote",
+        "scoring": "recall",
+        "train_score": 0.8901073517435405,
+        "cv_score": 0.8945173745173746,
+        "best_params": {
+            "model__C": 1.0
+        },
+        "training_time": 0.08,
+        "training_date": "2026-12-24T23:16:18.555230+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "e146fbd565ec40a08450f29477694522",
+        "model_name": "DecisionTreeClassifier",
+        "data_configuration": "smote",
+        "scoring": "recall",
+        "train_score": 0.9942263270896572,
+        "cv_score": 0.9846094446094448,
+        "best_params": {
+            "model__max_depth": 6
+        },
+        "training_time": 0.24,
+        "training_date": "2026-12-24T23:16:18.631858+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "8f62cbd12cf9415b961ed6a9103df808",
+        "model_name": "BaggingClassifier",
+        "data_configuration": "smote",
+        "scoring": "recall",
+        "train_score": 1.0,
+        "cv_score": 0.9884585684585685,
+        "best_params": {
+            "model__n_estimators": 50
+        },
+        "training_time": 6.98,
+        "training_date": "2026-12-24T23:16:18.871065+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "103808201409492ebf95547768ca3d1d",
+        "model_name": "RandomForestClassifier",
+        "data_configuration": "smote",
+        "scoring": "recall",
+        "train_score": 1.0,
+        "cv_score": 0.9923047223047223,
+        "best_params": {
+            "model__n_estimators": 100,
+            "model__max_depth": 10
+        },
+        "training_time": 5.55,
+        "training_date": "2026-12-24T23:16:25.851542+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "8d9cff6c9e904753bae1a86bcb897e49",
+        "model_name": "AdaBoostClassifier",
+        "data_configuration": "smote",
+        "scoring": "recall",
+        "train_score": 0.9973056563263493,
+        "cv_score": 0.9876893376893378,
+        "best_params": {
+            "model__n_estimators": 350,
+            "model__learning_rate": 1.0
+        },
+        "training_time": 8.76,
+        "training_date": "2026-12-24T23:16:31.402359+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_id": "378524f52b254afcb8ce83d1204861a8",
+        "model_name": "GradientBoostingClassifier",
+        "data_configuration": "smote",
+        "scoring": "recall",
+        "train_score": 1.0,
+        "cv_score": 0.9946124146124147,
+        "best_params": {
+            "model__n_estimators": 150,
+            "model__max_depth": 7,
+            "model__learning_rate": 1.0
+        },
+        "training_time": 10.81,
+        "training_date": "2026-12-24T23:16:40.162516+07:00",
+        "cv": 5,
+        "n_iter": 20,
+        "random_state": 123
+    },
+    {
+        "model_name": [
+            "Undersampling - KNeighborsClassifier",
+            "Undersampling - LogisticRegression",
+            "Undersampling - DecisionTreeClassifier",
+            "Undersampling - BaggingClassifier",
+            "Undersampling - RandomForestClassifier",
+            "Undersampling - AdaBoostClassifier",
+            "Undersampling - GradientBoostingClassifier",
+            "Oversampling - KNeighborsClassifier",
+            "Oversampling - LogisticRegression",
+            "Oversampling - DecisionTreeClassifier",
+            "Oversampling - BaggingClassifier",
+            "Oversampling - RandomForestClassifier",
+            "Oversampling - AdaBoostClassifier",
+            "Oversampling - GradientBoostingClassifier",
+            "SMOTE - KNeighborsClassifier",
+            "SMOTE - LogisticRegression",
+            "SMOTE - DecisionTreeClassifier",
+            "SMOTE - BaggingClassifier",
+            "SMOTE - RandomForestClassifier",
+            "SMOTE - AdaBoostClassifier",
+            "SMOTE - GradientBoostingClassifier"
+        ],
+        "model_id": [
+            "18ec5926c3eb4f00990bb422d78d23b6",
+            "d390e2a791b64faba35e93896ddd76e2",
+            "fb9c76cd7ad64d248a5d27fc6ef02c37",
+            "2924886f4f5e4969bad807e297e57c6e",
+            "03c80c26a006480998fcdaa3421277d2",
+            "85f72014e85842fcb1a9c91929084b2c",
+            "1015f4239271413e833ed7dcfc0065c1",
+            "1b53c012bffc4feca2a915ff351c1dac",
+            "9250ff2cf1574df498c316d0b8b93a0d",
+            "490d7fffe0394d3793ba2aaf0bc01355",
+            "bb1df16270c44db28c3818e5242583f2",
+            "0f68464f14984e80a2ed5771df3691e4",
+            "61f9cd8cbd3a4249aabc85cbf97b15d1",
+            "3328391247814f218a367efe20bd7bde",
+            "1acd604b85a5472183dd46b4c5e53ef4",
+            "6ad9a35252234e7d9de9011fd99195b9",
+            "c8ee9c36e2354ecd99ddad1522561441",
+            "5c553116c3664270a9a7a0415900668d",
+            "5a3b4eec5c8d4a75963fd24d7b0bc5a4",
+            "0ffbfac7d1f345819ed54714be8bc195",
+            "1c9946baf5e84ec184ae24cd592e48fc"
+        ],
+        "training_time": [
+            2.549828,
+            0.086723,
+            0.139193,
+            1.956269,
+            0.929077,
+            1.644101,
+            1.399768,
+            0.180247,
+            0.084931,
+            0.137437,
+            2.900624,
+            1.194056,
+            2.066627,
+            3.802524,
+            0.137727,
+            0.068398,
+            0.141981,
+            3.196867,
+            1.361267,
+            2.272638,
+            5.648234
+        ],
+        "training_date": [
+            "2026-12-26 19:40:49.264955",
+            "2026-12-26 19:40:51.815015",
+            "2026-12-26 19:40:51.901844",
+            "2026-12-26 19:40:52.041164",
+            "2026-12-26 19:40:53.997573",
+            "2026-12-26 19:40:54.926794",
+            "2026-12-26 19:40:56.571061",
+            "2026-12-26 19:40:57.970971",
+            "2026-12-26 19:40:58.151474",
+            "2026-12-26 19:40:58.236555",
+            "2026-12-26 19:40:58.374111",
+            "2026-12-26 19:41:01.274877",
+            "2026-12-26 19:41:02.469099",
+            "2026-12-26 19:41:04.535859",
+            "2026-12-26 19:41:08.338518",
+            "2026-12-26 19:41:08.476323",
+            "2026-12-26 19:41:08.544872",
+            "2026-12-26 19:41:08.686928",
+            "2026-12-26 19:41:11.883911",
+            "2026-12-26 19:41:13.245321",
+            "2026-12-26 19:41:15.518091"
+        ],
+        "train_prec": [
+            0.9494626102119412,
+            0.8943215051885994,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.9022359121466469,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.9229602526370762,
+            1.0,
+            0.9998073217726396,
+            1.0,
+            0.9904296388806534,
+            1.0
+        ],
+        "cv_prec": [
+            0.9258711913884328,
+            0.89266338440532,
+            0.9587746305418718,
+            0.9714285714285715,
+            0.9728587319243605,
+            1.0,
+            0.9661473727422004,
+            1.0,
+            0.9020914318886215,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.9984220354808591,
+            0.9254724069032474,
+            0.9793146990999452,
+            0.9830617764058023,
+            0.9862880332003184,
+            0.9840842525498209,
+            0.9840400858429799
+        ],
+        "data_configuration": [
+            "Undersampling",
+            "Undersampling",
+            "Undersampling",
+            "Undersampling",
+            "Undersampling",
+            "Undersampling",
+            "Undersampling",
+            "Oversampling",
+            "Oversampling",
+            "Oversampling",
+            "Oversampling",
+            "Oversampling",
+            "Oversampling",
+            "Oversampling",
+            "SMOTE",
+            "SMOTE",
+            "SMOTE",
+            "SMOTE",
+            "SMOTE",
+            "SMOTE",
+            "SMOTE"
+        ]
     }
 ]
